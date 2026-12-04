@@ -1,0 +1,10 @@
+if [ -d "$dir" ]; then
+    backup_name="backup_$(date +%Y%m%d_%H%M%S).tar.gz"
+    tar -czf "$backup_name" "$dir"
+    echo "Backup completed successfully!"
+    echo "Backup file: $backup_name"
+else
+    echo "Directory does not exist!"
+Fi
+chmod +x backup.bash
+./backup.bash
