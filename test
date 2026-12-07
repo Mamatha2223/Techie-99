@@ -1,2 +1,6 @@
+<<<<<<< Updated upstream
 echo "Working on file two" > file2.txt
 
+=======
+echo "This is version 2" > demo.txt
+>>>>>>> Stashed changes
