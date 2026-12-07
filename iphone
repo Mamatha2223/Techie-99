@@ -1,1 +1,1 @@
-echo "Welcome to Git" > sample.txt
+echo "Welcome to Git - Updated by User 2" > sample.txt
