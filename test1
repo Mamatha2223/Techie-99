@@ -1,1 +1,1 @@
-echo "This is dev branch updated content" > conflict.txt
+This is the resolved content from both branches.
